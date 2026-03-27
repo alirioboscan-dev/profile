@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mi Perfil | My Profile</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v6.1.2/css/all.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <div class="header-container">
+        <h1>Mi Perfil</h1>
+      </div>
+    </header>
+
+    <main>
+  <div class="container">
+    <div class="card">
+      <div class="profile-image">
+        <img
+          src="https://media.licdn.com/dms/image/v2/D4D03AQGS70FHkIfZdA/profile-displayphoto-scale_400_400/B4DZwRWFD2GQAg-/0/1769817528102?e=1776297600&v=beta&t=hkgdvlwDoGr5amLtBdtlvDqaERlHr5awRK8raGEd5Kw"
+          alt="Foto de perfil de Alirio Boscán"
+          width="220"
+        />
+      </div>
+
+      <div class="profile-info">
+        <h2>Alirio Boscán</h2>
+        <h3>Programador Ruby on Rails</h3>
+
+        <p>
+          Me encanta construir productos web claros y útiles. Estoy aprendiendo
+          HTML y CSS para crear interfaces accesibles, rápidas y con buen diseño.
+          En mi tiempo libre me gusta explorar nuevas tecnologías y mejorar mi
+          inglés técnico.
+        </p>
+
+        <p>
+          <button type="button">Contáctame</button>
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="social-links">
+        <ul>
+          <li>
+            <a href="https://www.linkedin.com/alirioboscanm" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/alirioboscan-dev" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          </li>
+          <li>
+            <a href="https://x.com/aliriojose000" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-twitter"></i> Twitter
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</main>
+
+    <footer>
+      <div class="footer-container">
+        <p>© <span id="year"></span> Alirio Boscán</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
